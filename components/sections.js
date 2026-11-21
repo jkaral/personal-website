@@ -425,7 +425,7 @@ export function Banner() {
   const { banner } = site;
   if (!banner) return null;
   return (
-    <section className="banner-wrap reveal" aria-label="Banner">
+    <section className="banner-wrap" aria-label="Banner">
       <div className="banner">
         <BannerCollage handle={banner.handle} items={banner.items || []} />
       </div>

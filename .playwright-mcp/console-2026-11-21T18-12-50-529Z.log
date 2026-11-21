@@ -1,0 +1,2 @@
+[    6690ms] [ERROR] Not signed in with the identity provider. @ https://x.com/yiannibuilds:1
+[    7731ms] [ERROR] [GSI_LOGGER]: FedCM get() rejects with NetworkError: Error retrieving a token. @ https://abs.twimg.com/x-web/x-web/assets/D8WFyW7j.js:6
