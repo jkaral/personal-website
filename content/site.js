@@ -20,24 +20,28 @@ const site = {
   siteTitle: "Yianni Karakoulas",
   siteDescription: "Yianni Karakoulas — creating human-first software projects and exploring agentic AI.",
 
-  // ---------- Mouse trail (homepage): paintings pop up under the mouse as it moves ----------
-  // Public-domain paintings from Van Gogh's era to ~1930 (from Wikimedia Commons), in /public/images/trail.
-  // All still images (no added zoom / sway / colour effects).
+  // ---------- Mouse trail (every page but contact): images pop up under the mouse as it moves ----------
+  // Ancient Greek sculptures (cut out on a transparent background) and modern Greek paintings (19th to
+  // early 20th century), as PNGs in /public/images/trail. All public domain or CC0, from Wikimedia Commons.
   trail: [
-    { src: "/images/trail/starry-night.jpg", title: "The Starry Night, Van Gogh (1889)" },
-    { src: "/images/trail/sunflowers.jpg", title: "Sunflowers, Van Gogh (1888)" },
-    { src: "/images/trail/cafe-terrace.jpg", title: "Café Terrace at Night, Van Gogh (1888)" },
-    { src: "/images/trail/van-gogh-self-portrait.jpg", title: "Self-Portrait, Van Gogh (1887)" },
-    { src: "/images/trail/water-lilies.jpg", title: "Water Lilies, Monet (1906)" },
-    { src: "/images/trail/grande-jatte.jpg", title: "A Sunday on La Grande Jatte, Seurat (1884)" },
-    { src: "/images/trail/moulin-rouge.jpg", title: "At the Moulin Rouge, Toulouse-Lautrec (1892)" },
-    { src: "/images/trail/the-scream.jpg", title: "The Scream, Munch (1893)" },
-    { src: "/images/trail/the-kiss.jpg", title: "The Kiss, Klimt (1908)" },
-    { src: "/images/trail/la-danse.jpg", title: "Dance (I), Matisse (1909)" },
-    { src: "/images/trail/composition-7.jpg", title: "Composition VII, Kandinsky (1913)" },
-    { src: "/images/trail/black-square.jpg", title: "Black Square, Malevich (1915)" },
-    { src: "/images/trail/mondrian.jpg", title: "Composition II in Red, Blue and Yellow, Mondrian (1930)" },
-    { src: "/images/trail/american-gothic.jpg", title: "American Gothic, Grant Wood (1930)" },
+    // sculptures
+    { src: "/images/trail/venus-de-milo.png", title: "Venus de Milo (c. 150–125 BC), Louvre" },
+    { src: "/images/trail/nike-of-samothrace.png", title: "Winged Victory of Samothrace (c. 190 BC), Louvre" },
+    { src: "/images/trail/discobolus.png", title: "Discobolus (Roman copy of Myron's bronze, c. 450 BC)" },
+    { src: "/images/trail/artemision-bronze.png", title: "Artemision Bronze, Zeus or Poseidon (c. 460 BC), Athens" },
+    { src: "/images/trail/charioteer-of-delphi.png", title: "Charioteer of Delphi (c. 470 BC), Delphi" },
+    { src: "/images/trail/kouros.png", title: "Kroisos Kouros (c. 530 BC), Athens" },
+    { src: "/images/trail/caryatid.png", title: "Caryatid from the Erechtheion (c. 420 BC), British Museum" },
+    { src: "/images/trail/laocoon.png", title: "Laocoön and His Sons, Vatican Museums" },
+    // paintings
+    { src: "/images/trail/gyzis-eros-and-the-painter.png", title: "Eros and the Painter, Nikolaos Gyzis" },
+    { src: "/images/trail/gyzis-nymph-and-cupid.png", title: "Nymph and Cupid, Nikolaos Gyzis" },
+    { src: "/images/trail/lytras-awaiting.png", title: "Awaiting, Nikiforos Lytras (c. 1895–1900)" },
+    { src: "/images/trail/lytras-burning-of-the-flagship.png", title: "The Burning of the Turkish Flagship by Kanaris, Nikiforos Lytras" },
+    { src: "/images/trail/iakovidis-childrens-symphony.png", title: "Children's Symphony, Georgios Iakovidis (1894)" },
+    { src: "/images/trail/iakovidis-cold-shower.png", title: "Cold Shower, Georgios Iakovidis" },
+    { src: "/images/trail/volanakis-sailing-ships-at-dawn.png", title: "Sailing Ships at Dawn, Konstantinos Volanakis" },
+    { src: "/images/trail/theophilos-sappho-and-alcaeus.png", title: "Sappho and Alcaeus, Theophilos Hatzimichail (1932)" },
   ],
 
   // ---------- Live status (shown in the top bar and hero) ----------
@@ -379,6 +383,7 @@ const site = {
           { name: "Google Calendar", url: "https://calendar.google.com", icon: "/images/icons/googlecalendar.svg", color: "#4285F4" },
           { name: "Git", url: "https://git-scm.com", icon: "/images/icons/git.svg", color: "#F05032" },
           { name: "VS Code", url: "https://code.visualstudio.com", icon: "/images/icons/vscode.svg", color: "#007ACC" },
+          { name: "Herdr", url: "https://herdr.dev", icon: "/images/icons/herdr.png", fullColor: true },
           { name: "YPT", icon: "/images/icons/ypt.png", fullColor: true },
         ],
       },

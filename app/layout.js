@@ -16,6 +16,7 @@ import ParticleBackground from "../components/ParticleBackground";
 import SwirlLine from "../components/SwirlLine";
 import Sidebar from "../components/Sidebar";
 import FeedbackChat from "../components/FeedbackChat";
+import CursorTrail from "../components/CursorTrail";
 import { Banner } from "../components/sections";
 import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
@@ -73,6 +74,8 @@ export default function RootLayout({ children }) {
       <body>
         {site.particles !== false && <ParticleBackground />}
         <SwirlLine />
+        {/* images that pop up under the mouse as it moves: every page except /contact (see CursorTrail.js) */}
+        <CursorTrail items={site.trail || []} />
         <a className="skip" href="#main">Skip to content</a>
         <header className="topbar">
           <div className="topbar-inner">

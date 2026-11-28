@@ -1,6 +1,10 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import { usePathname } from "next/navigation";
+
+// Shown on every page (app/layout.js) except these:
+const OFF_ON = ["/contact"];
 
 // Paintings that pop up under the mouse as it moves (the same behaviour as justinzwu.com's popups,
 // with public-domain paintings instead of his clips):
@@ -53,10 +57,12 @@ function overSomething(e) {
 
 export default function CursorTrail({ items = [] }) {
   const layer = useRef(null);
+  const pathname = usePathname() || "";
+  const off = OFF_ON.some((p) => pathname === p || pathname.startsWith(`${p}/`));
 
   useEffect(() => {
     const el = layer.current;
-    if (!el || !items.length) return;
+    if (!el || !items.length || off) return;
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     if (!window.matchMedia("(hover: hover) and (pointer: fine)").matches) return; // no mouse
 
@@ -111,7 +117,8 @@ export default function CursorTrail({ items = [] }) {
       window.removeEventListener("pointermove", onMove);
       el.replaceChildren();
     };
-  }, [items]);
+  }, [items, off]);
 
+  if (off) return null;
   return <div ref={layer} className="trail-layer" aria-hidden="true" />;
 }

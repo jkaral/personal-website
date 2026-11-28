@@ -608,10 +608,8 @@ p { margin: 0 0 1em; }
 /* ---- Uses: floating bubble -> grid ---- */
 .uses-stage { display: grid; place-items: center; min-height: 340px; }
 .uses-bubble { position: relative; width: 210px; height: 210px; border-radius: 50%; border: 0; padding: 0; cursor: pointer; color: var(--on-accent);
-  background: radial-gradient(circle at 32% 28%, color-mix(in srgb, var(--accent) 70%, #fff) 0%, var(--accent) 55%, color-mix(in srgb, var(--accent) 85%, #000) 100%);
-  box-shadow: 0 24px 50px -12px color-mix(in srgb, var(--text) 45%, transparent), inset 0 -10px 30px rgba(0,0,0,.18);
+  background: var(--accent);
   animation: bubble-float 4.2s ease-in-out infinite; transition: transform .3s cubic-bezier(.2,.75,.2,1); }
-.uses-bubble::before { content: ""; position: absolute; top: 14%; left: 20%; width: 34%; height: 20%; border-radius: 50%; background: rgba(255,255,255,.22); filter: blur(4px); transform: rotate(-25deg); }
 .uses-bubble:hover { animation-play-state: paused; transform: scale(1.06); }
 .uses-bubble:focus-visible { outline: 3px solid var(--accent); outline-offset: 8px; }
 .uses-bubble-core { position: relative; display: grid; gap: 4px; place-items: center; height: 100%; }
@@ -619,7 +617,6 @@ p { margin: 0 0 1em; }
 .uses-bubble-sub { font-family: var(--font-sans), sans-serif; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; opacity: .75; }
 /* app icons orbiting the bubble */
 .uses-orbit { position: absolute; top: 50%; left: 50%; width: 38px; height: 38px; margin: -19px 0 0 -19px; border-radius: 50%; background: var(--surface);
-  box-shadow: 0 6px 16px -4px color-mix(in srgb, var(--text) 35%, transparent);
   animation: orbit 18s linear infinite; animation-delay: calc(var(--i) / var(--n) * -18s); }
 .uses-orbit::before { content: ""; position: absolute; inset: 9px; background: var(--tint, var(--text)); -webkit-mask: var(--icon) center / contain no-repeat; mask: var(--icon) center / contain no-repeat; }
 @keyframes orbit { from { transform: rotate(0deg) translateX(138px) rotate(0deg); } to { transform: rotate(360deg) translateX(138px) rotate(-360deg); } }
@@ -627,7 +624,7 @@ p { margin: 0 0 1em; }
 @media (prefers-reduced-motion: reduce) { .uses-bubble, .uses-orbit { animation: none; } .uses-orbit { transform: rotate(calc(var(--i) / var(--n) * 360deg)) translateX(138px) rotate(calc(var(--i) / var(--n) * -360deg)); } }
 
 .uses-panel { cursor: zoom-out; width: 100%; background: var(--surface); border: 1px solid var(--border); border-radius: 22px; padding: 26px 28px 30px;
-  box-shadow: 0 30px 60px -30px color-mix(in srgb, var(--text) 40%, transparent); animation: panel-pop .45s cubic-bezier(.2,.8,.2,1); transform-origin: 50% 40%; }
+  animation: panel-pop .45s cubic-bezier(.2,.8,.2,1); transform-origin: 50% 40%; }
 @keyframes panel-pop { from { opacity: 0; transform: scale(.55); border-radius: 50%; } }
 .uses-panel-head { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 8px; }
 .uses-panel-intro { margin: 0; color: var(--muted); }
@@ -1109,6 +1106,9 @@ body { overflow-x: clip; }                                   /* full-bleed banne
 .home .tagline { font-size: calc(18px + 3pt); }
 /* every section heading in lowercase (work, projects, awards, hobbies, writing, contact, ...) */
 .section-title { text-transform: lowercase; }
+/* every section heading sits on a solid block, inverted from the page (like the banner): black block with
+   white text in light mode, white block with black text in dark mode. Only as wide as the word. */
+.section-title { width: fit-content; background: var(--banner-bg); color: var(--banner-text); line-height: 1.1; padding: .04em .16em .1em; }
 /* front page: GitHub activity in its own section (where the Recently photos used to be), centred */
 .home-github { display: flex; justify-content: center; }
 .home-github .contrib { margin-top: 0; }
@@ -1205,6 +1205,9 @@ body { overflow-x: clip; }                                   /* full-bleed banne
 .ethic-github .contrib { margin-top: 0; }
 .ethic-uses { display: flex; justify-content: center; margin-top: 56px; }
 .ethic-uses:has(.uses-stage.is-open) { display: block; } /* opened into the grid: full width */
+/* Uses bubble -> "Work" title: half the old gap (85px stage slack + two section paddings), pulled up by
+   half the slack + one section padding. Only while the bubble is closed, so the open grid keeps its room. */
+.ethic-uses:not(:has(.uses-stage.is-open)) { margin-bottom: calc(-42.5px - clamp(72px, 9vw, 130px)); }
 /* work ethic: the quote fits on one line beside its speaker button, and the "hear it in greek" note sits
    under the button (arrow pointing up at it) so it can't run into the GitHub graph on the right */
 .ethic-top .quote blockquote { font-size: 34px; }

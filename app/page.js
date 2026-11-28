@@ -2,7 +2,6 @@ import site from "../content/site";
 import RecentlyStack from "../components/RecentlyStack";
 import NameCycle from "../components/NameCycle";
 import HandMark from "../components/HandMark";
-import CursorTrail from "../components/CursorTrail";
 import ScrollHighlight from "../components/ScrollHighlight";
 
 // The landing page ("me"): the intro (name, tagline, the "now" list beside the Recently photos).
@@ -17,8 +16,6 @@ export default function Home() {
   return (
     // .home: landing-page text sizes (see the "Landing page text sizes" block in globals.css)
     <div className="home">
-      {/* paintings that pop up under the mouse as it moves */}
-      <CursorTrail items={site.trail || []} />
       {/* draws the marker highlight on the <mark>s in the "now" list */}
       <ScrollHighlight />
       {/* Intro */}

@@ -1,0 +1,107 @@
+- generic [active] [ref=f12e1]:
+  - link "Skip to content" [ref=f12e2] [cursor=pointer]:
+    - /url: "#main"
+  - banner:
+    - generic:
+      - link "Home" [ref=f12e3] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f12e6]:
+        - generic [ref=f12e7]:
+          - button "Feedback group chat" [ref=f12e8] [cursor=pointer]
+          - generic [aria-hidden]:
+            - generic: as an engineer i'm always looking for feedback
+        - link "Email" [ref=f12e11] [cursor=pointer]:
+          - /url: mailto:j.karal2008@gmail.com
+        - link "GitHub" [ref=f12e14] [cursor=pointer]:
+          - /url: https://github.com/jkaral
+        - link "LinkedIn" [ref=f12e17] [cursor=pointer]:
+          - /url: https://www.linkedin.com/in/john-karakoulas
+        - link "X" [ref=f12e20] [cursor=pointer]:
+          - /url: https://x.com/yiannibuilds
+        - button "Hide the icons" [expanded] [ref=f12e23] [cursor=pointer]
+        - generic [aria-hidden] [ref=f12e24]: ⇧shift+y
+        - button "Toggle dark mode" [ref=f12e25] [cursor=pointer]
+  - complementary "Sections" [ref=f12e29]:
+    - navigation [ref=f12e30]:
+      - list [ref=f12e31]:
+        - listitem [ref=f12e32]:
+          - link "me" [ref=f12e33] [cursor=pointer]:
+            - /url: /#top
+        - listitem [ref=f12e34]:
+          - link "work ethic" [ref=f12e35] [cursor=pointer]:
+            - /url: /work-ethic
+        - listitem [ref=f12e36]:
+          - link "identity" [ref=f12e37] [cursor=pointer]:
+            - /url: /identity
+        - listitem [ref=f12e38]:
+          - link "contact" [ref=f12e39] [cursor=pointer]:
+            - /url: /contact
+        - listitem [ref=f12e40]:
+          - link "resume" [ref=f12e41] [cursor=pointer]:
+            - /url: /resume.pdf
+    - generic [ref=f12e42]:
+      - 'generic "On the turntable: Max B" [ref=f12e148]'
+      - generic [ref=f12e44]:
+        - button "Pause" [ref=f12e150] [cursor=pointer]
+        - paragraph [ref=f12e48]:
+          - generic [ref=f12e49]: Max B
+          - generic [ref=f12e151]: A$AP Rocky
+      - generic [ref=f12e51]:
+        - 'button "Shimmer by Fuel: put it on the turntable" [ref=f12e52]'
+        - 'button "Wonderful Tonight by Babyface: put it on the turntable" [ref=f12e53]'
+        - 'button "Heaven by Warrant: put it on the turntable" [ref=f12e54]'
+        - 'button "#skeptacore pt. 3 by Skepta, Ryder: put it on the turntable" [ref=f12e55]'
+        - 'button "The Heat by Alok & Jazzy: put it on the turntable" [ref=f12e56]'
+        - 'button "Max B by A$AP Rocky: put it on the turntable" [disabled]'
+  - main [ref=f12e58]:
+    - generic [ref=f12e60]:
+      - heading "Contact" [level=2] [ref=f12e61]
+      - generic [ref=f12e62]:
+        - generic [ref=f12e63]:
+          - paragraph [ref=f12e64]: You're more than welcome to reach out if you'd like to discuss opportunities, have a quick chat, or just to say hi! I'm always looking forward to meeting new people.
+          - generic [ref=f12e65]:
+            - link "j.karal2008@gmail.com" [ref=f12e66] [cursor=pointer]:
+              - /url: mailto:j.karal2008@gmail.com
+            - link "GitHub" [ref=f12e70] [cursor=pointer]:
+              - /url: https://github.com/jkaral
+            - link "LinkedIn" [ref=f12e74] [cursor=pointer]:
+              - /url: https://www.linkedin.com/in/john-karakoulas
+            - link "X" [ref=f12e78] [cursor=pointer]:
+              - /url: https://x.com/yiannibuilds
+        - generic [ref=f12e82]:
+          - generic [ref=f12e83]:
+            - generic [ref=f12e84]:
+              - generic [ref=f12e85]: Full Name *
+              - textbox "Full Name" [ref=f12e86]
+            - generic [ref=f12e87]:
+              - generic [ref=f12e88]: Email Address *
+              - textbox "Email Address" [ref=f12e89]
+          - generic [ref=f12e90]:
+            - generic [ref=f12e91]:
+              - text: Company
+              - emphasis [ref=f12e92]: (optional)
+            - textbox "Company (optional)" [ref=f12e93]
+          - generic [ref=f12e94]:
+            - generic [ref=f12e95]: Message *
+            - textbox "Message" [ref=f12e96]
+          - generic [ref=f12e97]:
+            - generic [ref=f12e98]:
+              - text: GitHub
+              - emphasis [ref=f12e99]: (optional)
+            - textbox "GitHub (optional)" [ref=f12e100]:
+              - /placeholder: github.com/username
+          - generic [ref=f12e102]:
+            - text: Website
+            - textbox [ref=f12e103]
+          - paragraph [ref=f12e104]: "* Required"
+          - button "Send message" [ref=f12e105] [cursor=pointer]
+  - region "Banner" [ref=f12e106]:
+    - generic [ref=f12e108]:
+      - img [aria-hidden]:
+        - generic: "@YIANNI"
+  - contentinfo [ref=f12e129]:
+    - generic [ref=f12e132]:
+      - paragraph [ref=f12e136]: © 2026 Yianni Karakoulas
+      - paragraph [ref=f12e137]: Designed and built by Yianni Karakoulas.
+  - button "Open Next.js Dev Tools" [ref=f12e143] [cursor=pointer]
+  - alert [ref=f12e147]
