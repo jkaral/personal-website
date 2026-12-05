@@ -108,7 +108,7 @@ const site = {
         "currently ",
         { text: "1 of 20 internationally", mark: "highlight" },
         " building with Claude Wildcard Scholarship, ",
-        { text: "project coming dec 2nd", mark: "underline" },
+        { text: "project coming dec 30th", mark: "underline" },
       ],
       [{ text: "seeking summer 2027 internships", mark: "underline" }],
     ],
