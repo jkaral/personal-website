@@ -28,6 +28,7 @@ const INTERACTIVE = [
   "a", "button", "input", "textarea", "select", "label", "summary", "option", "video", "audio", "iframe",
   "[role='button']", "[role='link']", "[role='tab']", "[contenteditable='true']", "[tabindex]:not([tabindex='-1'])",
   ".contrib", ".pile", ".vinyl", ".record-deck", ".carried-record", ".uses-stage", ".collage", ".chat-wrap", ".chat-panel", ".sidebar", ".topbar",
+  ".geo-run", ".geo-world", ".reading-list", // Geography Nerding animation + the Reading list
 ].join(",");
 
 // true if (x, y) is on one of the lines of words that belong directly to `el`

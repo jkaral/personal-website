@@ -1192,7 +1192,10 @@ body { overflow-x: clip; }                                   /* full-bleed banne
 }
 
 /* front page: no "Recently" label; the top of the photo stack lines up with the top of the list */
-.home .hero-now .recently-head { display: none; }
+.home .hero-now .recently:not(.expanded) .recently-head { display: none; }
+/* once opened, keep the label hidden but show the Collapse button at the right */
+.home .hero-now .recently.expanded .recently-label { display: none; }
+.home .hero-now .recently.expanded .recently-head { justify-content: flex-end; }
 .home .hero-now .recently { margin-top: 0; }
 .home .hero-now .pile { margin-top: 0; }
 

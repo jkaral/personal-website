@@ -90,7 +90,9 @@ const site = {
       ],
       [
         { text: "auditing brain2qwerty", mark: "highlight" },
-        " alongside meta labs scientists @ ",
+        " alongside ",
+        { text: "META", url: "https://ai.meta.com/", logo: "/images/logos/meta.svg" },
+        " labs scientists @ ",
         { text: "UTMIST", url: "https://www.utmist.ca/", logo: "/images/logos/utmist.png" },
         " and ",
         { text: "UTBIOME", url: "https://utbiome.skule.ca/", logo: "/images/logos/utbiome.png" },
@@ -427,7 +429,7 @@ const site = {
         ratio: 2.632,
         x: 44, y: 46, w: 5.79, r: -4, // 1.25x the height of the Man United crest
         title: "chicken joe",
-        caption: "the epitome of \"chill\"; my reminder to, sometimes, take things slow",
+        caption: "the epitome of \"chill\"",
       },
       {
         src: "/images/banner/cloud-runners.webp",
@@ -469,7 +471,7 @@ const site = {
         ratio: 1,
         x: 29, y: 62, w: 11, r: -8,
         title: "olympiacos",
-        caption: "είσαι στο μυαλοοοοοοοοο κάτι μαγικοοοοοοοοο...",
+        caption: "εισαι στο μυαλόοοο κάτι μαγικόοοο",
       },
       {
         src: "/images/banner/ucl-ball.png",
@@ -497,7 +499,7 @@ const site = {
         ratio: 2.022,
         x: 88, y: 34, w: 7, r: 0,
         title: "Tobias Fünke",
-        caption: "character from arrested development, top 3 david cross performances",
+        caption: "A tortured savant",
       },
       {
         src: "/images/banner/loux.png",
