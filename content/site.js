@@ -80,13 +80,13 @@ const site = {
     // or the writing pages' marker highlight: { text, mark: "highlight" }.
     now: [
       [
-        { text: "nhl player market value modelling", mark: "underline" },
+        "working on ",
+        { text: "KAPSO", url: "https://github.com/Leeroo-AI/kapso" },
+        ", ",
+        { text: "a recursive research engine", mark: "highlight" },
         " @ ",
-        {
-          text: "The Quantitative Finance Club",
-          url: "https://www.linkedin.com/company/the-quantitative-finance-club-university-of-toronto/posts/?feedView=all",
-          logo: "/images/logos/qfc.png",
-        },
+        { text: "Leeroo-AI", url: "https://www.ycombinator.com/companies/leeroo", logo: "/images/logos/leeroo.png" },
+        " (YC P25)", // non-breaking space keeps "(YC P25)" on one line
       ],
       [
         { text: "auditing brain2qwerty", mark: "highlight" },
@@ -96,13 +96,13 @@ const site = {
         { text: "UTBIOME", url: "https://utbiome.skule.ca/", logo: "/images/logos/utbiome.png" },
       ],
       [
-        "working on ",
-        { text: "KAPSO", url: "https://github.com/Leeroo-AI/kapso" },
-        ", ",
-        { text: "a recursive research engine", mark: "highlight" },
+        { text: "nhl player market value modelling", mark: "underline" },
         " @ ",
-        { text: "Leeroo-AI", url: "https://www.ycombinator.com/companies/leeroo", logo: "/images/logos/leeroo.png" },
-        " (YC P25)", // non-breaking space keeps "(YC P25)" on one line
+        {
+          text: "The Quantitative Finance Club",
+          url: "https://www.linkedin.com/company/the-quantitative-finance-club-university-of-toronto/posts/?feedView=all",
+          logo: "/images/logos/qfc.png",
+        },
       ],
       [
         "currently ",
