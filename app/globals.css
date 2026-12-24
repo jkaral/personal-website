@@ -1129,9 +1129,11 @@ body { overflow-x: clip; }                                   /* full-bleed banne
 .home-uses .uses-arrow { width: 72px; height: 48px; transform: rotate(62deg); margin-bottom: 4px; }
 .home-uses .uses-note-text { margin: 0; font-size: 28px; transform: rotate(-3deg); transform-origin: center; }
 /* front page: half the space between the tagline and the list + photos row (58px -> 29px: the tagline's
-   22px + 7px above the row), with the list and the photos both starting at the top of the row so their
-   tops line up */
-.home .hero-now { margin-top: 7px; align-items: flex-start; }
+   22px + 7px above the row) */
+.home .hero-now { margin-top: 7px; align-items: center; column-gap: 80px; }
+/* front page: a wider list so the bigger text has room, which pushes the photo stack to the right;
+   the stack sits centred on the middle of the list */
+.home .hero-now .now-list { max-width: 760px; }
 
 /* ============ Sidebar record deck: turntable + shelf of records (components/RecordShelf.js) ============ */
 .record-deck { width: 160px; display: flex; flex-direction: column; align-items: center; gap: 10px; user-select: none; -webkit-user-select: none; }
@@ -1192,7 +1194,7 @@ body { overflow-x: clip; }                                   /* full-bleed banne
   .hero-now { max-width: calc(100vw / var(--zoom, 1) - 2 * var(--side) - 64px); }
 }
 
-/* front page: no "Recently" label; the top of the photo stack lines up with the top of the list */
+/* front page: no "Recently" label above the photo stack */
 .home .hero-now .recently:not(.expanded) .recently-head { display: none; }
 /* once opened, keep the label hidden but show the Collapse button at the right */
 .home .hero-now .recently.expanded .recently-label { display: none; }
