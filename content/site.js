@@ -21,18 +21,8 @@ const site = {
   siteDescription: "Yianni Karakoulas — creating human-first software projects and exploring agentic AI.",
 
   // ---------- Mouse trail (every page but contact): images pop up under the mouse as it moves ----------
-  // Ancient Greek sculptures (cut out on a transparent background) and modern Greek paintings (19th to
-  // early 20th century), as PNGs in /public/images/trail. All public domain or CC0, from Wikimedia Commons.
+  // Modern Greek paintings only (19th to early 20th century; the sculpture PNGs are unused), as PNGs in /public/images/trail. All public domain or CC0, from Wikimedia Commons.
   trail: [
-    // sculptures
-    { src: "/images/trail/venus-de-milo.png", title: "Venus de Milo (c. 150–125 BC), Louvre" },
-    { src: "/images/trail/nike-of-samothrace.png", title: "Winged Victory of Samothrace (c. 190 BC), Louvre" },
-    { src: "/images/trail/discobolus.png", title: "Discobolus (Roman copy of Myron's bronze, c. 450 BC)" },
-    { src: "/images/trail/artemision-bronze.png", title: "Artemision Bronze, Zeus or Poseidon (c. 460 BC), Athens" },
-    { src: "/images/trail/charioteer-of-delphi.png", title: "Charioteer of Delphi (c. 470 BC), Delphi" },
-    { src: "/images/trail/kouros.png", title: "Kroisos Kouros (c. 530 BC), Athens" },
-    { src: "/images/trail/caryatid.png", title: "Caryatid from the Erechtheion (c. 420 BC), British Museum" },
-    { src: "/images/trail/laocoon.png", title: "Laocoön and His Sons, Vatican Museums" },
     // paintings
     { src: "/images/trail/gyzis-eros-and-the-painter.png", title: "Eros and the Painter, Nikolaos Gyzis" },
     { src: "/images/trail/gyzis-nymph-and-cupid.png", title: "Nymph and Cupid, Nikolaos Gyzis" },
