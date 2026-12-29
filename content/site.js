@@ -79,6 +79,15 @@ const site = {
         " (YC P25)", // non-breaking space keeps "(YC P25)" on one line
       ],
       [
+        "engineering ",
+        { text: "open-source", url: "https://github.com/sandbox-technologies/radius/pulls?q=is%3Apr+author%3Ajkaral+is%3Amerged" },
+        " ",
+        { text: "agent chat and browser UI", mark: "highlight" },
+        " @ ",
+        { text: "Radius", url: "https://www.ycombinator.com/companies/radiusbrowser", logo: "/images/logos/radius.png" },
+        " (YC F25)",
+      ],
+      [
         { text: "auditing brain2qwerty", mark: "highlight" },
         " alongside ",
         { text: "META", url: "https://ai.meta.com/", logo: "/images/logos/meta.svg" },
@@ -215,7 +224,7 @@ const site = {
       year: "2026",
       // a list so "writing section" can link down to the Writing section
       description: [
-        "Built from scratch with Next.js 15 and deployed on Vercel, with web analytics from a Vercel Bot. The server components pull live data (e.g. streaks on Duolingo or GitHub) and the group chat runs on Upstash Redis with one set per like so the count is live. I added features like the string tracer, the \"uses bubble\" and highlighting meaningful parts of my ",
+        "Built from scratch with Next.js 15 and deployed on Vercel, with web analytics from a Vercel Bot. The server components pull live data (e.g. streaks on Duolingo or GitHub) and the group chat runs on Upstash Redis with one set per like so the count is live. I added features like the string tracer, the stack & workflow section and highlighting meaningful parts of my ",
         { text: "writing", url: "/identity#writing" },
         ".",
       ],
